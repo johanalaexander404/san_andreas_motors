@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulario – Grove Street Motors</title>
+  <link rel="stylesheet" href="grove.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo-icon">🏚️</div>
+    <h1 class="nombre-empresa"> san andreas motors</h1>
+    <p class="slogan">Los mejor es solo para los aptos</p>
+  </header>
+  <nav class="navbar">
+    <a href="gs_sedanes.html" class="nav-item">Sedanes</a>
+    <a href="gs_suvs.html" class="nav-item"> SUVs</a>
+    <a href="gs_deportivos.html" class="nav-item">Deportivos</a>
+    <a href="gs_electricos.html" class="nav-item">Eléctricos</a>
+  </nav>
+
+  <section class="form-section">
+    <h2>// Háblanos //</h2>
+    <div class="formulario">
+      <input type="text"  id="nombre"   placeholder="Tu nombre" />
+      <input type="email" id="correo"   placeholder="Tu correo" />
+      <input type="tel"   id="telefono" placeholder="Teléfono" />
+      <input type="text"  id="auto"     placeholder="¿Qué ride te interesa?" />
+      <select id="operacion">
+        <option value="">¿Qué vas a hacer?</option>
+        <option value="comprar">Comprar un auto</option>
+        <option value="vender">Vender mi auto</option>
+      </select>
+      <textarea id="mensaje" placeholder="Cuéntanos más..." rows="4"></textarea>
+      <button onclick="enviarFormulario()">Enviar 🏚️</button>
+      <p id="confirmacion" class="confirmacion"></p>
+    </div>
+  </section>
+
+  <footer>
+    <span class="icon-footer">🏚️</span>
+    <p> san andreas motors</p>
+  </footer>
+
+  <script>
+    function enviarFormulario() {
+      var nombre    = document.getElementById('nombre').value;
+      var correo    = document.getElementById('correo').value;
+      var operacion = document.getElementById('operacion').value;
+      var mensaje   = document.getElementById('confirmacion');
+
+      if (nombre === '' || correo === '' || operacion === '') {
+        mensaje.style.color = '#ff4444';
+        mensaje.textContent = 'Falta tu nombre, correo o tipo de operación';
+        return;
+      }
+
+      mensaje.style.color = '#00ff41';
+      mensaje.textContent = 'Recibido, ' + nombre + '. Te contactamos pronto, mantente pendiente';
+
+      document.getElementById('nombre').value    = '';
+      document.getElementById('correo').value    = '';
+      document.getElementById('telefono').value  = '';
+      document.getElementById('auto').value      = '';
+      document.getElementById('operacion').value = '';
+      document.getElementById('mensaje').value   = '';
+    }
+  </script>
+</body>
+</html>

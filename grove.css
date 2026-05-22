@@ -1,0 +1,206 @@
+
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Barlow', sans-serif;
+  background: #08223a;
+  color: #cccccc;
+}
+
+
+.header {
+  background: #1a1a1a;
+  border-bottom: 3px solid #00ff41;
+  padding: 28px 20px;
+  text-align: center;
+}
+.logo-icon { font-size: 3rem; }
+.nombre-empresa {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.6rem;
+  color: #00ff41;
+  letter-spacing: 6px;
+}
+.slogan {
+  font-size: 0.78rem;
+  letter-spacing: 3px;
+  color: #555;
+  margin-top: 4px;
+  text-transform: uppercase;
+}
+
+.navbar {
+  background: #0d0d0d;
+  border-bottom: 1px solid #222;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.nav-item {
+  color: #888;
+  text-decoration: none;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1rem;
+  letter-spacing: 3px;
+  padding: 14px 28px;
+  border-right: 1px solid #222;
+  transition: color 0.2s, background 0.2s;
+}
+.nav-item:first-child { border-left: 1px solid #222; }
+.nav-item:hover { color: #00ff41; background: #151515; }
+
+.info-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+}
+.card {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-left: 4px solid #00ff41;
+  border-radius: 2px;
+  padding: 28px;
+  max-width: 400px;
+  width: 100%;
+}
+.card h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.3rem;
+  color: #00ff41;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+.card p { font-size: 0.88rem; line-height: 1.9; font-weight: 300; }
+
+.titulo-seccion {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.8rem;
+  color: #00ff41;
+  letter-spacing: 6px;
+  text-align: center;
+  padding: 40px 20px 6px;
+}
+.subtitulo {
+  text-align: center;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  color: #c3e626;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+.autos-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 0 20px 50px;
+}
+.auto-card {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 2px;
+  width: 100%;
+  max-width: 620px;
+  display: flex;
+  overflow: hidden;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.auto-card:hover { border-color: #00ff41; transform: translateX(5px); }
+.auto-card img {
+  width: 220px;
+  min-height: 180px;
+  object-fit: cover;
+  filter: brightness(0.7) saturate(0.6);
+  flex-shrink: 0;
+}
+.auto-card:hover img { filter: brightness(0.95) saturate(1); }
+.auto-info { padding: 20px; flex: 1; }
+.auto-info h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  color: #eeeeee;
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+}
+.precio { font-size: 1rem; color: #00ff41; margin-bottom: 12px; font-weight: 400; }
+.specs { list-style: none; font-size: 0.82rem; line-height: 2; font-weight: 300; }
+.specs li::before { content: '> '; color: #00ff41; font-weight: 700; }
+.btn-contacto {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 9px 22px;
+  background: transparent;
+  color: #00ff41;
+  border: 1px solid #00ff41;
+  border-radius: 2px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 3px;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.btn-contacto:hover { background: #00ff41; color: #111; }
+
+
+.form-section {
+  background: #0d0d0d;
+  border-top: 1px solid #222;
+  padding: 48px 20px;
+}
+.form-section h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  color: #00ff41;
+  letter-spacing: 4px;
+  text-align: center;
+  margin-bottom: 28px;
+}
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+.formulario input,
+.formulario select,
+.formulario textarea {
+  padding: 12px 14px;
+  background: #111;
+  border: 1px solid #2a2a2a;
+  border-radius: 2px;
+  color: #eee;
+  font-family: 'Barlow', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 300;
+}
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus { outline: none; border-color: #00ff41; }
+.formulario select option { background: #1a1a1a; }
+.formulario button {
+  padding: 13px;
+  background: transparent;
+  color: #00ff41;
+  border: 1px solid #00ff41;
+  border-radius: 2px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1rem;
+  letter-spacing: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.formulario button:hover { background: #00ff41; color: #111; }
+.confirmacion { text-align: center; font-family: 'Bebas Neue', sans-serif; font-size: 0.95rem; letter-spacing: 2px; min-height: 1.5em; margin-top: 4px; }
+
+footer {
+  background: #0d0d0d;
+  border-top: 3px solid #00ff41;
+  text-align: center;
+  padding: 20px;
+}
+footer p { font-family: 'Bebas Neue', sans-serif; font-size: 0.8rem; letter-spacing: 4px; color: #444; }
+.icon-footer { font-size: 1.4rem; display: block; margin-bottom: 6px; }
